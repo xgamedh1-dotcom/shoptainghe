@@ -1,13 +1,15 @@
-WEBSITE TAI NGHE BLUETOOTH
+AUDIOZONE - WEBSITE TAI NGHE
 
-1. Giải nén file ZIP.
-2. Mở thư mục shop_tai_nghe_m10.
-3. Nhấp đúp vào index.html để xem website bằng trình duyệt.
+Cấu trúc:
+- index.html
+- assets/ (các ảnh sản phẩm)
 
-Website gồm 2 mẫu:
-- Tai Nghe Bluetooth M10 Pro
-- Tai Nghe Bluetooth Móc Vành Tai
+FORM ĐẶT HÀNG:
+- Form được cấu hình gửi thông tin đến xgamedh1@gmail.com qua dịch vụ FormSubmit.
+- Lần đầu sử dụng, chủ email cần mở thư kích hoạt do FormSubmit gửi đến và xác nhận cho phép nhận biểu mẫu.
+- Sau khi kích hoạt, khách điền form trên website và bấm ĐẶT HÀNG NGAY.
+- Form cần có kết nối Internet. Nếu dịch vụ chưa được kích hoạt hoặc gặp lỗi mạng, website sẽ báo chưa gửi được.
 
-Ảnh sản phẩm nằm trong thư mục assets.
-Biểu mẫu hiện chỉ tạo nội dung yêu cầu để sao chép; chưa kết nối hệ thống nhận đơn.
-Giá bán và các thông tin bảo hành cần được người bán xác nhận trước khi đăng công khai.
+ĐƯA LÊN GITHUB PAGES:
+- Giữ index.html và thư mục assets cùng cấp.
+- Upload toàn bộ nội dung trong thư mục shop_tai_nghe_m10 lên thư mục gốc (root) của repository.
